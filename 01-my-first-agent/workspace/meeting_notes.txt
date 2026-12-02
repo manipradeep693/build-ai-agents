@@ -1,0 +1,4 @@
+# Meeting Notes (Dec 1)
+- Launch Video 1: What is an AI Agent?
+- Launch Video 2: Build Your First AI Agent (Folder structure + Flow)
+- Next up: Video 3 connecting Gmail & Notion with MCP!
