@@ -1,0 +1,17 @@
+[
+  {
+    "id": "EM-1",
+    "from": "client@acme.ai",
+    "subject": "URGENT: Need Q4 AI Agent demo ready by Friday"
+  },
+  {
+    "id": "EM-2",
+    "from": "newsletter@techdaily.dev",
+    "subject": "Weekly AI Digest — 10 new papers"
+  },
+  {
+    "id": "EM-3",
+    "from": "team@stackmode.dev",
+    "subject": "URGENT: Publish Video 3 MCP repo before 6 PM"
+  }
+]
